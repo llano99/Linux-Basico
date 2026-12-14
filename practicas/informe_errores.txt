@@ -1,0 +1,5 @@
+14-12-2026
+5
+Error de autenticacion
+Error de conexion SSH
+Servicio web detenido
