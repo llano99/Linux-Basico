@@ -16,8 +16,8 @@ Repositorio de la asignatura **Implantación de Sistemas Operativos** (1º ASIR 
 
 ## Estructura del repositorio
 
-- `1.md` – `5.md`: documentación teórica, prácticas y bibliografía.
-- `img/`: capturas de terminal y navegador que demuestran las prácticas realizadas.
-- `scripts/`: script `crearCopias.sh` para copias de seguridad comprimidas en `.tar.gz`.
-- `web/`: página HTML de inicio personalizada para Apache2 (`index.html`).
-- `practicas/`: ficheros de entrada y resultados obtenidos en los ejercicios de filtros.
+- 1.md – 5.md: documentación teórica, prácticas y bibliografía.
+- img/: capturas de terminal y navegador que demuestran las prácticas realizadas.
+- scripts/: script crearCopias.sh para copias de seguridad comprimidas en .tar.gz.
+- web/: página HTML de inicio personalizada para Apache2 (index.html).
+- practicas/: ficheros de entrada y resultados obtenidos en los ejercicios de filtros.
